@@ -1,6 +1,5 @@
-v11.0.0-test14
-- Plasma Rifle: extra shots from 25 armor
-- Anti-Gravity: rays reach 18 blocks
-- Missile Pack: +25 armor piercing
-- Power Cube: stats count next to a gun
+v11.0.0-test15
+- Plasma Rifle: extra shots come as a burst
+- Psychic: units glow like the hero
+- Super Soldier: dodge also gives armor
 - Everyone needs this version
