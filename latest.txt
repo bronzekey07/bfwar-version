@@ -1,1 +1,5 @@
-v11.0-test3
+v11.0-test4
+- What's New: this list, once after every update
+- What's New button on the campaign screen
+- The update notice shows what is new, too
+- Groundwork for playing online together
