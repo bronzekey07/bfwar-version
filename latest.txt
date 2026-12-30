@@ -1,6 +1,5 @@
-v11.0-test7
-- Riot Shield is now the Ballistic Shield
-- Revolver: unloads six shots in a second
-- Revolver: Howitzer smoke trail and sound
-- Revolver: golden flash for each new stack
+v11.0-test8
+- Party button on the world map: make or pick a named room and stay together
+- Text chat with your party
+- Ready check starts a versus battle with the faction of the campaign you view
 - Everyone needs this version to play together
