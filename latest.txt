@@ -1,5 +1,6 @@
-v11.0-test9
+v11.0.0-test10
+- Party button on the planet screen
 - Co-op endless: in a party, pick Endless and tap Play to ask your partner
-- One shared center, each with own faction
-- Fixed: party battles used the wrong faction
+- All factions unlocked
+- No Google login at start
 - Everyone needs this version
