@@ -1,6 +1,5 @@
-v11.0.0-test10
-- Party button on the planet screen
-- Co-op endless: in a party, pick Endless and tap Play to ask your partner
-- All factions unlocked
-- No Google login at start
+v11.0.0-test11
+- Co-op campaign: all 25 missions
+- In a party, pick a planet, a mission and tap Play to ask your partner
+- Each has a base, one team
 - Everyone needs this version
