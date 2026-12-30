@@ -1,5 +1,3 @@
-v11.0.0-test15
-- Plasma Rifle: extra shots come as a burst
-- Psychic: units glow like the hero
-- Super Soldier: dodge also gives armor
+v11.0.0-test16
+- Sergeant with Revolver: 1 in 10 shots calls in a mortar shell
 - Everyone needs this version
