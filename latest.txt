@@ -1,4 +1,6 @@
-v11.0.0-test12
-- Party button fixed: it is now really there, above Multiplayer and on each planet's map
-- The notice about new versions works again
+v11.0.0-test13
+- New: CUSTOM GAME button next to PARTY
+- Add AI allies and enemies, up to 4 on each side, and pick their factions
+- Pick the map, its size and the AI's strength
+- Your party partner can join either side
 - Everyone needs this version
