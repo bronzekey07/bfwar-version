@@ -1,4 +1,5 @@
-v11.0-test5
-- Online: leaving the app for a moment no longer ends the match, the other player waits
-- Folding phones: touch works after unfolding
+v11.0-test6
+- Set your name in the multiplayer menu
+- Lost connection: the match waits up to a minute and your phone rejoins by itself
+- The game keeps running in the background during online games
 - Everyone needs this version to play together
