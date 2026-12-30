@@ -1,5 +1,4 @@
-v11.0.0-test11
-- Co-op campaign: all 25 missions
-- In a party, pick a planet, a mission and tap Play to ask your partner
-- Each has a base, one team
+v11.0.0-test12
+- Party button fixed: it is now really there, above Multiplayer and on each planet's map
+- The notice about new versions works again
 - Everyone needs this version
