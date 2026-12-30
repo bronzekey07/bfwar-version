@@ -1,6 +1,6 @@
-v11.0.0-test13
-- New: CUSTOM GAME button next to PARTY
-- Add AI allies and enemies, up to 4 on each side, and pick their factions
-- Pick the map, its size and the AI's strength
-- Your party partner can join either side
+v11.0.0-test14
+- Plasma Rifle: extra shots from 25 armor
+- Anti-Gravity: rays reach 18 blocks
+- Missile Pack: +25 armor piercing
+- Power Cube: stats count next to a gun
 - Everyone needs this version
