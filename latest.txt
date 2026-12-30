@@ -1,5 +1,4 @@
-v11.0-test4
-- What's New: this list, once after every update
-- What's New button on the campaign screen
-- The update notice shows what is new, too
-- Groundwork for playing online together
+v11.0-test5
+- Online: leaving the app for a moment no longer ends the match, the other player waits
+- Folding phones: touch works after unfolding
+- Everyone needs this version to play together
