@@ -1,5 +1,5 @@
-v11.0-test8
-- Party button on the world map: make or pick a named room and stay together
-- Text chat with your party
-- Ready check starts a versus battle with the faction of the campaign you view
-- Everyone needs this version to play together
+v11.0-test9
+- Co-op endless: in a party, pick Endless and tap Play to ask your partner
+- One shared center, each with own faction
+- Fixed: party battles used the wrong faction
+- Everyone needs this version
