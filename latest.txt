@@ -1,5 +1,4 @@
-v11.0.0-test22
-- New: Fusion War. Enemies in the campaign and Endless bring full, matched gear
-- New: Solar War, in Options: the original items and enemies, with all the rest
-- Custom games know both
-- Everyone needs this version
+v11.0.0-test23
+- New: the sun shows the mode. Blue in Fusion War, yellow in Solar War, also in battles
+- Your own sun: COLORS, then Sun. Body and glow have their own color
+- Only you see your sun
