@@ -1,3 +1,6 @@
-v11.0.0-test16
-- Sergeant with Revolver: 1 in 10 shots calls in a mortar shell
+v11.0.0-test17
+- Faction colors: 6 schemes each or your own
+- Up to 200 units a side, and Large and Huge armies in custom games
+- Big battles run faster
+- Bullet trail for the Revolver
 - Everyone needs this version
