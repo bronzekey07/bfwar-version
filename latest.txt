@@ -1,4 +1,4 @@
-v11.0.0-test23
-- New: the sun shows the mode. Blue in Fusion War, yellow in Solar War, also in battles
-- Your own sun: COLORS, then Sun. Body and glow have their own color
-- Only you see your sun
+v11.0.0-test24
+- Fixed: the matchmaking error after a ready check
+- Fixed: menu buttons cut off on unfolded phones
+- The party says so if the other phone has another version
