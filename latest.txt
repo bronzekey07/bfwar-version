@@ -1,4 +1,6 @@
-v11.0.0-test20
-- Your faction colors now reach your turrets, walls, power blocks and totems
-- Summoned units wear their owner's colors, and so do mind controlled ones
+v11.0.0-test21
+- The AI builds forts in its faction's style
+- Its blocks take 3 seconds to rise
+- Map walls match the enemy's colors
+- Options: sliders for sound effects, music, screen shake and flashes
 - Everyone needs this version
