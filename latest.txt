@@ -1,5 +1,5 @@
-v11.0.0-test18
-- Your faction colors are now seen by everyone in your party
-- Two players with the same faction look different
-- New in test17: colors, bigger armies, faster battles, Revolver trail
+v11.0.0-test19
+- Co-op campaign: as many enemies as players
+- Fixed: your partner's base now stands beside yours
+- Custom games: tap You to change your faction
 - Everyone needs this version
