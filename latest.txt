@@ -1,6 +1,5 @@
-v11.0.0-test25
-- Map editor: CUSTOM GAME, MY MAPS. Save and share your maps
-- Custom games on campaign maps
-- An AI ally for missions and Endless
-- Energy Cells shock. Weak Goblock items and banners speed up squads
-- Forts guard the Power Block
+v11.0.0-test26
+- Blockoids: Cloaking Device doubles damage out of hiding, a kill hides again
+- More damage to stunned enemies
+- Retreat makes units stronger, Fusion Energy burns, Force Wave returns damage
+- Better enemy loadouts in Fusion War
