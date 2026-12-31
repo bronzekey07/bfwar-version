@@ -1,5 +1,6 @@
-v11.0.0-test26
-- Blockoids: Cloaking Device doubles damage out of hiding, a kill hides again
-- More damage to stunned enemies
-- Retreat makes units stronger, Fusion Energy burns, Force Wave returns damage
-- Better enemy loadouts in Fusion War
+v11.0.0-test27
+- Goblocks: one more slot, two guns, two melee weapons and a shield at once
+- Gun is an SMG, Big Gun hits hard but slow
+- Second Blockbot arm weapon needs Titan
+- Energy Fist chains lightning and charges
+- The list of equipped gear scrolls
