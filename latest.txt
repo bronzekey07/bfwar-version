@@ -1,4 +1,6 @@
-v11.0.0-test24
-- Fixed: the matchmaking error after a ready check
-- Fixed: menu buttons cut off on unfolded phones
-- The party says so if the other phone has another version
+v11.0.0-test25
+- Map editor: CUSTOM GAME, MY MAPS. Save and share your maps
+- Custom games on campaign maps
+- An AI ally for missions and Endless
+- Energy Cells shock. Weak Goblock items and banners speed up squads
+- Forts guard the Power Block
