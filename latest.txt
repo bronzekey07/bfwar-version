@@ -1,6 +1,5 @@
-v11.0.0-test17
-- Faction colors: 6 schemes each or your own
-- Up to 200 units a side, and Large and Huge armies in custom games
-- Big battles run faster
-- Bullet trail for the Revolver
+v11.0.0-test18
+- Your faction colors are now seen by everyone in your party
+- Two players with the same faction look different
+- New in test17: colors, bigger armies, faster battles, Revolver trail
 - Everyone needs this version
