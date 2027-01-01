@@ -1,4 +1,5 @@
-v11.0.0-test30
-- Splitting tamed: a unit splits once, its halves never do, and units under 60 hp can't
-- Fewer enemy Zomblocks split
-- Sniper Rifle: level 2 again
+v11.0.0-test31
+- Smart Gun: level 3, volleys of long-range beams (the Scout's too)
+- Engineer level 5: two bots with his guns
+- Fixed: Stasis Gun, Psychic and missiles fire as far as the main gun
+- Lazarus Field: 1st revive is certain, later ones rarer but stronger
