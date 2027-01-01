@@ -1,7 +1,4 @@
-v11.0.0-test29
-- Heroes tamed: new powers grow by level
-- New: Machine Pistol, Lazarus Field
-- Goblocks fire both guns at once
-- Blockoid auras: more armor
-- Psychic, Stasis and missiles let units pick their own range
-- Retreat freeze fixed
+v11.0.0-test30
+- Splitting tamed: a unit splits once, its halves never do, and units under 60 hp can't
+- Fewer enemy Zomblocks split
+- Sniper Rifle: level 2 again
