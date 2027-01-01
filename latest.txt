@@ -1,6 +1,7 @@
-v11.0.0-test27
-- Goblocks: one more slot, two guns, two melee weapons and a shield at once
-- Gun is an SMG, Big Gun hits hard but slow
-- Second Blockbot arm weapon needs Titan
-- Energy Fist chains lightning and charges
-- The list of equipped gear scrolls
+v11.0.0-test28
+- Humans: Double Barrel, Railgun, Smart Gun and a glowing katana
+- Martial Arts is gun-fu now
+- Backpacks stack, jet packs hover
+- All 15 heroes have new tricks
+- Hidden units ambush
+- Smarter Human enemies
