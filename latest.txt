@@ -1,7 +1,7 @@
-v11.0.0-test28
-- Humans: Double Barrel, Railgun, Smart Gun and a glowing katana
-- Martial Arts is gun-fu now
-- Backpacks stack, jet packs hover
-- All 15 heroes have new tricks
-- Hidden units ambush
-- Smarter Human enemies
+v11.0.0-test29
+- Heroes tamed: new powers grow by level
+- New: Machine Pistol, Lazarus Field
+- Goblocks fire both guns at once
+- Blockoid auras: more armor
+- Psychic, Stasis and missiles let units pick their own range
+- Retreat freeze fixed
