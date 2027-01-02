@@ -1,5 +1,6 @@
-v11.0.0-test33
-- New Human block: the Rail Cannon
-- Alone it is a slow, heavy turret
-- A Railgun soldier aims it: both fire at once, anywhere on the map
-- Inspired by fan art: the artist is named in the block's description
+v11.0.0-test34
+- Engineer's 3rd ability: Mech Drop!
+- It lands with the force of an E.M.P.
+- Autocannon, missiles and energy blade
+- Weak to piercing, poison and stasis
+- AI Engineers drop them, too
