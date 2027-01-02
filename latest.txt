@@ -1,5 +1,3 @@
-v11.0.0-test36
-- Mech Beacon really calls its mech now, and is a level 2 item
-- Rail Cannon: 100 minerals, one per player, a guided shot each minute (red lightning), explodes when destroyed
-- Rail weapons no longer one-shot bases
-- Backpacks all sit in one place
+v11.0.0-test37
+- New Human block: the Mech Bay builds a mech piece by piece in 75 seconds
+- New Goblock block: the Scrap Cannon fires guided shots on its own, but each one may blow it up
