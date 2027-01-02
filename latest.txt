@@ -1,6 +1,5 @@
-v11.0.0-test32
-- Railgun: cannon blast, full armor pierce, aims at units
-- Smart Gun: one heavy volley of beams
-- Fixed: tiny drones and trolls
-- Engineer: 1 drone at level 3, 2 at 5
-- Radioactive, Brute: new on-death rules
+v11.0.0-test33
+- New Human block: the Rail Cannon
+- Alone it is a slow, heavy turret
+- A Railgun soldier aims it: both fire at once, anywhere on the map
+- Inspired by fan art: the artist is named in the block's description
