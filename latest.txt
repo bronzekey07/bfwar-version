@@ -1,5 +1,5 @@
-v11.0.0-test35
-- New level 3 item for Humans: Mech Beacon!
-- One soldier calls a mech onto a crowd of enemies, once per squad
-- One mech per player at a time
-- Enemy Rocket squads carry it, too
+v11.0.0-test36
+- Mech Beacon really calls its mech now, and is a level 2 item
+- Rail Cannon: 100 minerals, one per player, a guided shot each minute (red lightning), explodes when destroyed
+- Rail weapons no longer one-shot bases
+- Backpacks all sit in one place
