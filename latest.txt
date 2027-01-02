@@ -1,6 +1,5 @@
-v11.0.0-test34
-- Engineer's 3rd ability: Mech Drop!
-- It lands with the force of an E.M.P.
-- Autocannon, missiles and energy blade
-- Weak to piercing, poison and stasis
-- AI Engineers drop them, too
+v11.0.0-test35
+- New level 3 item for Humans: Mech Beacon!
+- One soldier calls a mech onto a crowd of enemies, once per squad
+- One mech per player at a time
+- Enemy Rocket squads carry it, too
