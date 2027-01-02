@@ -1,5 +1,6 @@
-v11.0.0-test31
-- Smart Gun: level 3, volleys of long-range beams (the Scout's too)
-- Engineer level 5: two bots with his guns
-- Fixed: Stasis Gun, Psychic and missiles fire as far as the main gun
-- Lazarus Field: 1st revive is certain, later ones rarer but stronger
+v11.0.0-test32
+- Railgun: cannon blast, full armor pierce, aims at units
+- Smart Gun: one heavy volley of beams
+- Fixed: tiny drones and trolls
+- Engineer: 1 drone at level 3, 2 at 5
+- Radioactive, Brute: new on-death rules
